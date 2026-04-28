@@ -1,0 +1,18 @@
+.not-found img{
+    height: 600px ;
+    width: 600px;
+    position: relative;
+}
+
+.not-found{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.not-found h1{
+    font-size: 80px;
+    color: rgb(133, 133, 133);
+    position: absolute;
+    bottom: 50px;
+}

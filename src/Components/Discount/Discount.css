@@ -1,0 +1,133 @@
+.offer-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 250px;
+  height: 100vh;
+  width: fit-content;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Abstract colorful shapes behind */
+/* .offer-container::before {
+  content: "";
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  background: #ffb347;
+  border-radius: 50%;
+  top: -50px;
+  left: -80px;
+  z-index: 0;
+}
+.offer-container::after {
+  content: "";
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  background: #4a90e2;
+  border-radius: 50%;
+  bottom: -60px;
+  right: -60px;
+  z-index: 0;
+} */
+
+.offer-text {
+  flex: 1;
+  z-index: 1;
+}
+
+.offer-text h2 {
+  font-size: 48px;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.offer-text h3 {
+  font-size: 36px;
+  color: #e63946;
+  margin-bottom: 10px;
+}
+
+.offer-text p {
+  font-size: 30px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.offer-text ul {
+  list-style-type: none;
+  font-size: large;
+  padding-left: 20px;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.explore-btn {
+  background: #ff9c3f;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.explore-btn:hover {
+  background: #d46600;
+}
+
+.offer-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  z-index: 1;
+  border-radius: 50%;
+}
+
+.offer-image img {
+  max-width: 80%;
+  border-radius: 50%;
+  z-index: -1;
+}
+
+@media (max-width: 900px) {
+  .offer-container {
+    flex-direction: column;
+    padding: 40px 10px;
+    height: auto;
+    width: 100%;
+  }
+  .offer-image img {
+    max-width: 200px;
+    margin: 0 auto;
+  }
+  .offer-text h2 {
+    font-size: 32px;
+  }
+  .offer-text h3 {
+    font-size: 22px;
+  }
+  .offer-text p {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .offer-container {
+    padding: 20px 5px;
+  }
+  .offer-text h2 {
+    font-size: 22px;
+  }
+  .offer-text h3 {
+    font-size: 16px;
+  }
+  .offer-text p {
+    font-size: 14px;
+  }
+  .offer-image img {
+    max-width: 120px;
+  }
+}

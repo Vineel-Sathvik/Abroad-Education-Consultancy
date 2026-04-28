@@ -1,0 +1,58 @@
+.about-app {
+  background-color: #fdfbf4;
+  padding: 60px 20px;
+  font-family: "Arial", sans-serif;
+}
+
+.about-content {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+.about-title {
+  font-size: 32px;
+  color: #fa9420;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.about-description {
+  font-size: 18px;
+  color: #444;
+  margin-bottom: 30px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.about-subtitle {
+  font-size: 24px;
+  color: #fa9420;
+  margin-bottom: 15px;
+}
+
+.about-motive {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.about-list {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin-bottom: 30px;
+  color: #333;
+  line-height: 1.6;
+}
+
+.about-footer {
+  background: #b9e2f0;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 16px;
+  color: #222;
+}

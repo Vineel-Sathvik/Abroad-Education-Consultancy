@@ -1,0 +1,63 @@
+.discount-section {
+  background-color: #fdfbf4;
+  padding: 60px 20px;
+  text-align: center;
+  font-family: "Arial", sans-serif;
+}
+
+.discount-title {
+  font-size: 32px;
+  color: #fa9420;
+  margin-bottom: 10px;
+}
+
+.discount-subtitle {
+  font-size: 18px;
+  color: #444;
+  margin-bottom: 40px;
+}
+
+.discount-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.discount-card {
+  background: #b9e2f0;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.discount-card:hover {
+  transform: translateY(-5px);
+}
+
+.discount-card h2 {
+  font-size: 22px;
+  color: #fa9420;
+  margin-bottom: 15px;
+}
+
+.discount-card p {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.discount-btn {
+  background: #fa9420;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.discount-btn:hover {
+  background: #d97c15;
+}

@@ -1,0 +1,130 @@
+.logo-container{
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    padding: 10px;
+}
+
+.logo-container img{
+    height: 80px;
+    width: 100%;
+
+}
+
+.logo-container p{
+    font-size: 30px;
+    font-weight: 300;
+    color: white;
+    font-family: Harrington Regular;
+}
+
+nav{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+}
+
+.nav-links{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style-type: none;
+}
+
+.nav-links li{
+    padding: 0px 20px;
+    font-size: 20px;
+    font-weight: 500;
+    text-decoration: none;
+
+}
+
+/* .nav-links li:hover{
+    background-color: #36c7bb;
+    color: white;
+    cursor: pointer;
+    transform: scale(1.1);
+    box-shadow: 0 0 10px #36c7bb;
+    border-radius: 50px;
+    width: min-content;
+} */
+
+.nav-link{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-family: Arial;
+    transition: transform 0.5s ease;
+}
+
+
+.nav-link:hover{
+    color: #021a54;
+    cursor: pointer;
+    transform: scale(1.1);
+    width: min-content;
+}
+
+.login-signup button{
+    height: 40px;
+    width: 120px;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 50px;
+    font-size: 15px;
+    color: white;
+    background-color: #f69b2e;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.5s ease;
+}
+
+.login-signup button:hover{
+    background-color: #4e7dea;
+    transform: scale(1.1);
+    box-shadow: 0 0 10px #4e7dea;
+}
+
+@media (max-width: 900px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 0;
+  }
+  .logo-container img {
+    height: 60px;
+  }
+  .nav-links {
+    flex-direction: column;
+    width: 100%;
+    align-items: flex-start;
+    gap: 0;
+  }
+  .nav-links li {
+    padding: 10px 0;
+    width: 100%;
+  }
+  .login-signup {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+    align-items: flex-start;
+  }
+  .login-signup button {
+    width: 100%;
+    margin: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .logo-container img {
+    height: 40px;
+  }
+  nav {
+    padding: 0 5px;
+  }
+}
